@@ -29,7 +29,7 @@ Me (
             "reverse engineering", "system design"
         ]
     },
-    goals: ["senior swe", "Expert Codeforces", "MS2-HUST", "Ielts 7.0" ,
+    goals: ["senior swe", "Specialist Codeforces", "EE2-HUST", "ielts 6.5" ,
             "first prize of provincial-level outstanding student in computer science"],
     contacts: {
         "email": ["nguyenkhacbaolam2809@gmail.com", "nguyenkhacbaolam2809@thptchuyenhatinh.edu.vn"],
