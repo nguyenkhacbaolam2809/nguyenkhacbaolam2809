@@ -1,11 +1,11 @@
 <!-- README.md -->
 
-<h1 align="left" style="color:#cba6f7;">🌙 lambao — aka lamlord</h1>
+<h1 align="left" style="color:#cba6f7;">🌙 lambao — none lamlord</h1>
 
-<p align="left">
+<!--<p align="left">
   <img src="https://lanyard.cnrad.dev/api/1185116454207623172?bg=1e1e2e&borderRadius=20px&idleMessage=focusoncareer&theme=dark&animated=true" alt="Discord Presence" />
 </p>
-
+-->
 ---
 
 ```javascript
